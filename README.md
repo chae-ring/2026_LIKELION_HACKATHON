@@ -341,11 +341,11 @@ AI_API_KEY=
 
 | 이름 | 역할       | 담당                      |
 | -- | -------- | ----------------------- |
-| 여채린 | Backend  | Authentication, Product |
-| 김준수 | Backend  | Artwork, Recommendation |
-| 정재원 | Backend  | Collection              |
-| 이효빈 | Frontend | 상품 등록 및 아트워크 생성 UI  |
-| 임수종 | Frontend | 컬렉션 등록 및 조회 UI |
+| chae-ring | Backend  | Authentication, Product |
+| junsu02 | Backend  | Artwork, Recommendation |
+| wowuwewn | Backend  | Collection              |
+| hyoddi | Frontend | 상품 등록 및 아트워크 생성 UI  |
+| waterbell0329 | Frontend | 컬렉션 등록 및 조회 UI |
 
 ---
 
