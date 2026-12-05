@@ -47,15 +47,40 @@
 
 <div align="center">
 
-| 1. 제품 등록 | 2. 구매 사연 | 3. AI 아트워크 |
-| :---: | :---: | :---: |
-| <img src="./docs/images/phone-register.png" width="250" alt="시리얼 넘버로 제품 등록"> | <img src="./docs/images/phone-story.png" width="250" alt="구매 사연과 감정 선택"> | <img src="./docs/images/phone-artwork.png" width="250" alt="AI 디지털 아트워크 보증서"> |
-| 시리얼 넘버를 입력하면 제품 정보를 확인합니다 | 구매하게 된 순간과 감정을 기록합니다 | 사연과 감정이 담긴 보증서가 만들어집니다 |
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b>1. 제품 등록</b><br><br>
+      <img src="./docs/images/phone-register.png" width="230" alt="시리얼 넘버로 제품 등록"><br><br>
+      시리얼 넘버를 입력하면<br>제품 정보를 확인합니다
+    </td>
+    <td align="center" width="33%">
+      <b>2. 구매 사연</b><br><br>
+      <img src="./docs/images/phone-story.png" width="230" alt="구매 사연과 감정 선택"><br><br>
+      구매하게 된 순간과<br>감정을 기록합니다
+    </td>
+    <td align="center" width="33%">
+      <b>3. AI 아트워크</b><br><br>
+      <img src="./docs/images/phone-artwork.png" width="230" alt="AI 디지털 아트워크 보증서"><br><br>
+      사연과 감정이 담긴<br>보증서가 만들어집니다
+    </td>
+  </tr>
+</table>
 
-| 4. My Collection | 5. 다음 시즌 추천 |
-| :---: | :---: |
-| <img src="./docs/images/phone-collections.png" width="250" alt="My Collection"> | <img src="./docs/images/phone-recommendation.png" width="250" alt="등록 제품 기반 추천"> |
-| 보증서를 모아 보고 AS 상태를 확인합니다 | 내 컬렉션과 어울리는 상품을 최대 3개 추천합니다 |
+<table width="66%">
+  <tr>
+    <td align="center" width="50%">
+      <b>4. My Collection</b><br><br>
+      <img src="./docs/images/phone-collections.png" width="230" alt="My Collection"><br><br>
+      보증서를 모아 보고<br>AS 상태를 확인합니다
+    </td>
+    <td align="center" width="50%">
+      <b>5. 다음 시즌 추천</b><br><br>
+      <img src="./docs/images/phone-recommendation.png" width="230" alt="등록 제품 기반 추천"><br><br>
+      내 컬렉션과 어울리는 상품을<br>최대 3개 추천합니다
+    </td>
+  </tr>
+</table>
 
 </div>
 
