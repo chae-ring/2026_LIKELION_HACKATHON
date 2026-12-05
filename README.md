@@ -49,12 +49,12 @@
 
 | 1. 제품 등록 | 2. 구매 사연 | 3. AI 아트워크 |
 | :---: | :---: | :---: |
-| <img src="./docs/images/register.png" width="260" alt="시리얼 넘버로 제품 등록"> | <img src="./docs/images/story.png" width="260" alt="구매 사연과 감정 선택"> | <img src="./docs/images/artwork.png" width="260" alt="AI 디지털 아트워크 보증서"> |
+| <img src="./docs/images/phone-register.png" width="250" alt="시리얼 넘버로 제품 등록"> | <img src="./docs/images/phone-story.png" width="250" alt="구매 사연과 감정 선택"> | <img src="./docs/images/phone-artwork.png" width="250" alt="AI 디지털 아트워크 보증서"> |
 | 시리얼 넘버를 입력하면 제품 정보를 확인합니다 | 구매하게 된 순간과 감정을 기록합니다 | 사연과 감정이 담긴 보증서가 만들어집니다 |
 
 | 4. My Collection | 5. 다음 시즌 추천 |
 | :---: | :---: |
-| <img src="./docs/images/collections.png" width="260" alt="My Collection"> | <img src="./docs/images/recommendation.png" width="260" alt="등록 제품 기반 추천"> |
+| <img src="./docs/images/phone-collections.png" width="250" alt="My Collection"> | <img src="./docs/images/phone-recommendation.png" width="250" alt="등록 제품 기반 추천"> |
 | 보증서를 모아 보고 AS 상태를 확인합니다 | 내 컬렉션과 어울리는 상품을 최대 3개 추천합니다 |
 
 </div>
